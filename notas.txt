@@ -1,0 +1,17 @@
+Para desinstalar librerias es pip uninstall nombre_libreria
+Para instalar requirements es pip install -r requirements.txt
+Para actualizar paquetes a la ultima versión es pip install --upgrade -r requirements.txt
+para correr la app en tiempo real colocar flet -r login.py
+para activar entorno es venv\Scripts\activate
+
+ES DE IMPORTANCIA TENER EL ARCHIVO CERRADO
+Para  actualizar requirements es pip freeze > requirements.txt
+
+
+
+
+
+
+
+
+
